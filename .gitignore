@@ -1,0 +1,31 @@
+# ==========================================
+# GRUNDEX BV Website - .gitignore
+# ==========================================
+
+# 🔒 Sensitive files - NEVER commit these
+config*.php
+fix_admin.php
+db/
+
+# 🎥 Large video files (host separately)
+assets/videos/
+
+# PHP error logs
+*.log
+error_log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dependencies (if any added later)
+node_modules/
+vendor/
